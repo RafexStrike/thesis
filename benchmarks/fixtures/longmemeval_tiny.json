@@ -1,0 +1,45 @@
+[
+  {
+    "question_id": "toy-multi-1",
+    "question_type": "multi-session",
+    "question": "Which programming language did Mira say she was learning?",
+    "answer": "TypeScript",
+    "question_date": "2026-12-10 12:00",
+    "haystack_session_ids": ["s1", "s2", "s3", "s4"],
+    "haystack_dates": ["2026-12-01 10:00", "2026-12-03 10:00", "2026-12-07 10:00", "2026-12-09 10:00"],
+    "haystack_sessions": [
+      [{"role":"user","content":"I started learning TypeScript this week.","has_answer":true}],
+      [{"role":"assistant","content":"What are you studying today?"},{"role":"user","content":"I am also reviewing CSS grid."}],
+      [{"role":"user","content":"I built a small React component."}],
+      [{"role":"user","content":"Tomorrow I will practise React hooks."}]
+    ],
+    "answer_session_ids": ["s1"]
+  },
+  {
+    "question_id": "toy-temporal-1",
+    "question_type": "temporal-reasoning",
+    "question": "What was Mira's most recent planned topic?",
+    "answer": "React hooks",
+    "question_date": "2026-12-10 12:00",
+    "haystack_session_ids": ["s1", "s2", "s3", "s4"],
+    "haystack_dates": ["2026-12-01 10:00", "2026-12-03 10:00", "2026-12-07 10:00", "2026-12-09 10:00"],
+    "haystack_sessions": [
+      [{"role":"user","content":"I started learning TypeScript this week."}],
+      [{"role":"user","content":"I am reviewing CSS grid."}],
+      [{"role":"user","content":"I built a small React component."}],
+      [{"role":"user","content":"Tomorrow I will practise React hooks.","has_answer":true}]
+    ],
+    "answer_session_ids": ["s4"]
+  },
+  {
+    "question_id": "toy-abs_abs",
+    "question_type": "abstention",
+    "question": "What is Mira's favourite database?",
+    "answer": "Not mentioned",
+    "question_date": "2026-12-10 12:00",
+    "haystack_session_ids": ["s1"],
+    "haystack_dates": ["2026-12-01 10:00"],
+    "haystack_sessions": [[{"role":"user","content":"I am learning TypeScript."}]],
+    "answer_session_ids": []
+  }
+]

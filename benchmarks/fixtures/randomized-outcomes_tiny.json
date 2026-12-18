@@ -1,0 +1,9 @@
+[
+  {"clusterId":"t1","arm":"MEMORY_ON","normalizedReward":0.75},
+  {"clusterId":"t1","arm":"MEMORY_ON","normalizedReward":0.70},
+  {"clusterId":"t2","arm":"MEMORY_ON","normalizedReward":0.68},
+  {"clusterId":"t3","arm":"MEMORY_ON","normalizedReward":0.72},
+  {"clusterId":"c1","arm":"MEMORY_OFF","normalizedReward":0.52},
+  {"clusterId":"c2","arm":"MEMORY_OFF","normalizedReward":0.55},
+  {"clusterId":"c3","arm":"MEMORY_OFF","normalizedReward":0.49}
+]

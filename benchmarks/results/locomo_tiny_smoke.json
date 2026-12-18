@@ -1,0 +1,61 @@
+{
+  "benchmark": "LoCoMo evidence retrieval (retrieval-only; not end-to-end answer accuracy)",
+  "data": "/mnt/data/learner-memory-research/benchmarks/fixtures/locomo_tiny.json",
+  "conversations": 1,
+  "evaluatedQuestions": 3,
+  "skippedQuestionsWithoutEvidence": 0,
+  "metrics": {
+    "hybrid": {
+      "1": {
+        "hitRate": 1,
+        "evidenceRecall": 1,
+        "mrr": 1
+      },
+      "2": {
+        "hitRate": 1,
+        "evidenceRecall": 1,
+        "mrr": 1
+      },
+      "3": {
+        "hitRate": 1,
+        "evidenceRecall": 1,
+        "mrr": 1
+      }
+    },
+    "bm25": {
+      "1": {
+        "hitRate": 1,
+        "evidenceRecall": 1,
+        "mrr": 1
+      },
+      "2": {
+        "hitRate": 1,
+        "evidenceRecall": 1,
+        "mrr": 1
+      },
+      "3": {
+        "hitRate": 1,
+        "evidenceRecall": 1,
+        "mrr": 1
+      }
+    },
+    "recency": {
+      "1": {
+        "hitRate": 0.3333333333333333,
+        "evidenceRecall": 0.3333333333333333,
+        "mrr": 0.3333333333333333
+      },
+      "2": {
+        "hitRate": 0.3333333333333333,
+        "evidenceRecall": 0.3333333333333333,
+        "mrr": 0.3333333333333333
+      },
+      "3": {
+        "hitRate": 0.3333333333333333,
+        "evidenceRecall": 0.3333333333333333,
+        "mrr": 0.3333333333333333
+      }
+    }
+  },
+  "note": "Evidence Recall@k measures the fraction of annotated evidence turns retrieved. MRR uses the first retrieved annotated evidence turn. This runner does not call an LLM judge or score answer generation."
+}

@@ -1,0 +1,16 @@
+{
+  "analysis": "cluster-level intention-to-treat descriptive comparison",
+  "source": "/mnt/data/learner-memory-research/benchmarks/fixtures/randomized-outcomes_tiny.json",
+  "randomizedOutcomeRows": 7,
+  "treatmentClusters": 3,
+  "controlClusters": 3,
+  "treatmentMeanNormalizedReward": 0.7083333333333334,
+  "controlMeanNormalizedReward": 0.52,
+  "treatmentMinusControl": 0.18833333333333335,
+  "bootstrap95PercentileInterval": {
+    "lower": 0.15000000000000002,
+    "upper": 0.22166666666666668
+  },
+  "bootstrapReplicates": 1000,
+  "interpretation": "This is a cluster-level descriptive estimate. The interval is a nonparametric bootstrap over randomized assignment clusters, not a substitute for a preregistered causal analysis. The normalized reward is a prototype composite derived from baseline, follow-up and optional transfer scores."
+}

@@ -1,0 +1,43 @@
+{
+  "evaluation": "binary mastery calibration",
+  "source": "/mnt/data/learner-memory-research/benchmarks/fixtures/mastery-predictions_tiny.jsonl",
+  "observations": 4,
+  "brierScore": 0.08250000000000002,
+  "logLoss": 0.32844691758328565,
+  "expectedCalibrationError": 0.275,
+  "bins": [
+    {
+      "bin": 0,
+      "lower": 0,
+      "upper": 0.25,
+      "count": 1,
+      "meanPrediction": 0.2,
+      "observedRate": 0
+    },
+    {
+      "bin": 1,
+      "lower": 0.25,
+      "upper": 0.5,
+      "count": 1,
+      "meanPrediction": 0.3,
+      "observedRate": 0
+    },
+    {
+      "bin": 2,
+      "lower": 0.5,
+      "upper": 0.75,
+      "count": 1,
+      "meanPrediction": 0.6,
+      "observedRate": 1
+    },
+    {
+      "bin": 3,
+      "lower": 0.75,
+      "upper": 1,
+      "count": 1,
+      "meanPrediction": 0.8,
+      "observedRate": 1
+    }
+  ],
+  "note": "Observed labels must be independent criterion assessments, not the same LLM grader outputs used to update the learner model. Lower Brier, log loss and ECE are better."
+}

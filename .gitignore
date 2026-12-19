@@ -1,9 +1,41 @@
+# Dependencies
 node_modules/
+.venv/
+
+# Build output
 dist/
+build/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
-benchmarks/data/
-benchmarks/results/*.local.json
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs
 *.log
+logs/
+
+# OS and editor files
 .DS_Store
+.vscode/
+.idea/
+
+# Benchmark datasets and generated data
+benchmarks/LongTutor/data/**/*.jsonl
+benchmarks/LongTutor/data/**/*.json
+
+# Benchmark local backups
+benchmarks/LongTutor/backups/
+
+# Local-only benchmark results
+benchmarks/results/*.local.json
+benchmarks/results/*.local.jsonl
+
+# Temporary files
+*.tmp
+*.bak
